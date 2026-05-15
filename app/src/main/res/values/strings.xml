@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Work13 Task List</string>
+    <string name="home_title">Task List</string>
+    <string name="home_subtitle">Record daily study tasks and keep them locally.</string>
+    <string name="task_input_hint">Enter a task</string>
+    <string name="add_task">Add</string>
+    <string name="clear_tasks">Clear</string>
+    <string name="task_count">Tasks: %1$d</string>
+    <string name="empty_task_hint">Please enter a task first</string>
+    <string name="task_deleted">Task deleted</string>
+    <string name="no_tasks_to_clear">No tasks to clear</string>
+    <string name="tasks_cleared">All tasks cleared</string>
+</resources>
